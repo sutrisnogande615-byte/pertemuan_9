@@ -3,7 +3,7 @@
 ## Identitas Mahasiswa
 - **Nama:** []sutrisno gande
 - **NIM:** [250403010013]
-- **Kelas:** [kelas B]
+- **Kelas:** [kelas A]
 
 ## Hasil Eksekusi Program & Unittest
 > *(![alt text](<Screenshot 2026-12-14 120842-1.png>) `python praktikum_09.py` dan `python -m unittest test_praktikum_09.py -v`![alt text](<Screenshot 2026-12-14 123132.png>))*
